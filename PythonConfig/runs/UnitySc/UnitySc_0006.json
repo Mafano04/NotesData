@@ -1,0 +1,12 @@
+{
+  "configNumber": 6,
+  "runId": "UnitySc_0006",
+  "testId": "UnitySc",
+  "sceneName": "UnityScalabilityScene",
+  "repetition": 1,
+  "navigation": "NavMesh",
+  "body": "Animation",
+  "sociality": "Social",
+  "n_agent": 4,
+  "n_artifact": 2
+}

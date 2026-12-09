@@ -1,0 +1,12 @@
+{
+  "configNumber": 7,
+  "runId": "UnitySc_0007",
+  "testId": "UnitySc",
+  "sceneName": "UnityScalabilityScene",
+  "repetition": 1,
+  "navigation": "ML",
+  "body": "Capsule",
+  "sociality": "NotSocial",
+  "n_agent": 8,
+  "n_artifact": 1
+}
