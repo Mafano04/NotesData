@@ -74,7 +74,7 @@ Entrambi gli aspetti devono essere valutati (in alcuni casi in maniera separata)
 
 | TestName | Setup | Metrics |
 | :--- | :--- | :--- |
-| **MutualExclusion** | **`n Agt × 1 Art`** | `RunId`; `AgtId`; `AgtType`; `ArtId`; `Action`; `Timestamp`; `EndCause`; `EndT`; |
+| **MutualExclusion** | **`n Agt`** | `RunId`; `AgtId`; `AgtType`; `ArtId`; `Action`; `Timestamp`; `EndCause`; `EndT`; |
 | **LadderNav** | **`n Agt × j Spot`** | `RunId`; `AgtId`; `AgtType`; `transform`; `rotation`; `Timestamp`; |
 | **UnitySc** | **`n Agt × m Art`** | `RunId`; `AgtId`; `AgtType`; `CountTaskDone`; `Timestamp`; `DeltaTimeMs`; `FixedStepClamps`; `PingLatencyMs`; `EndCause`; `EndT`; |
 | **JaCaMoSc** | **`n Agt (complessità k)`** | `RunId`; `AgtId`; `AgtType`; `CountTaskDone`; `Timestamp`; `ReasoningCycleMs`; `CyclesPerSec`; `MailBoxSize`; `EventQueueSize`; `ActionLatencyMs`; `CpuPctJvm`; `JvmHeapMB`; `GcPauseMs`; `EndCause`; `EndT`; |
