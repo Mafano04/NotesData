@@ -1,0 +1,77 @@
+{
+  "unity_build_path": "./Build/JaCaUnity.exe",
+  "agent_dimensions": {
+    "navigation": ["ML", "NavMesh"],
+    "body": ["Capsule", "Animation"],
+    "sociality": ["Social", "NotSocial"]
+  },
+  "scalability_variants": [
+    { "navigation": "ML", "body": "Capsule", "sociality": "NotSocial" },
+    { "navigation": "NavMesh", "body": "Capsule", "sociality": "NotSocial" },
+    { "navigation": "NavMesh", "body": "Animation", "sociality": "Social" }
+  ],    
+  "tests": [
+    {
+      "id": "MutualExclusion",
+      "field": "AgtArtCohesion",
+      "scene": "MutualExclusionScene",
+      "agent_types": "ML_NavMesh",
+      "repetitions": 1,
+      "factors": {
+        "n_agent": [4, 8, 16],
+        "n_artifact": [1]
+      }
+    },
+    {
+      "id": "UnitySc",
+      "field": "Scalability",
+      "scene": "UnityScalabilityScene",
+      "agent_types": "scalability_variants",
+      "with_and_without_rendering": true,
+      "repetitions": 1,
+      "factors": {
+        "n_agent": [4, 8, 16],
+        "n_artifact": [1, 2, 4]
+      }
+    },
+    {
+      "id": "bdiCommunicationLimit",
+      "field": "AgtArtCohesion",
+      "scene": "BdiCommScene",
+      "agent_types": null,
+      "stop_condition": "messages_accumulate",
+      "repetitions": 1,
+      "factors": {
+        "n_agent": [2, 8, 16],
+        "msg_rate_per_s": [25, 50, 100]
+      }
+    },
+    {
+      "id": "StartupCost",
+      "field": "Scalability",
+      "scene": "StartupScene",
+      "agent_types": "scalability_variants",
+      "build_only": true,
+      "repetitions": 3,
+      "factors": {
+        "n_agent": [2, 8, 16],
+        "n_artifact": [1, 2, 4],
+        "cache_state": ["cold", "warm"]
+      }
+    },
+    {
+      "id": "QueueRealism",
+      "field": "AgtArtCohesion",
+      "scene": "QueueScene",
+      "agent_types": "ML_NavMesh",
+      "start_positions": "pos",
+      "repetitions": 1,
+      "factors": {
+        "n_agent": [5, 7, 8],
+        "n_artifact": [2],
+        "artifact_layout": null,
+        "service_time_s": [null, 10]
+      }
+    }
+  ]
+}
