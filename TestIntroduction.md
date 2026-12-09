@@ -81,6 +81,6 @@ Entrambi gli aspetti devono essere valutati (in alcuni casi in maniera separata)
 | **bdiCommunicationLimit** | **`n Agt`** | `RunId`; `AgtId`; `AgtType`; `MsgSent`; `MsgRecv`; `LatencyMs`; `MailBoxSize`; `ThroughputMsgPerSec`; `ReasoningCycleMs`; `EndCause`; `EndT`; |
 | **TimeScale** | **`timeScale × n Agt`** | `RunId`; `TimeScale`; `RealTimeFactor`; `SimTimeTot`; `CompletionRate`; `FixedStepClamps`; `DiffVsBaseline` (`DiffPosMedia`; `DiffTaskCompletate`); |
 | **StartupCost** | **`n Agt × m Art`** | `RunId`; `AgtN`; `ArtM`; `ColdWarm`; `SceneLoadMs`; `AgentInitMs`; `SocketSetupMs`; `JaCaMoReadyMs`; `TimeToFirstStepMs`; `RamMB`; `EndCause`; `EndT`; |
-| **QueueRealism** | **`n Ag`** | `RunId`; `AgtId`; `AgtType`; `ArtId`; `Event`; `Timestamp`; `QueueLen`; `WaitTimeMs`; `DistToArtM`; `NeighborDistM`; `QueueLinearity`; `FifoRankCorr`; `WaitDisplacementM`; `ReactionDelayMs`; `EndCause`; `EndT`; |
+| **QueueRealism** | **`n Agt`** | `RunId`; `AgtId`; `AgtType`; `ArtId`; `Event`; `Timestamp`; `QueueLen`; `WaitTimeMs`; `DistToArtM`; `NeighborDistM`; `QueueLinearity`; `FifoRankCorr`; `WaitDisplacementM`; `ReactionDelayMs`; `EndCause`; `EndT`; |
 
 >I test (soprattutto quelli sulla Scalability) sono da valutare su diversi agenti (ML vs navMesh; Capsula vs Animation; Social vs notSocial). Fanno eccezione `MutualExclusion` e `QueueRealism`: nel codice visto solo gli agenti ML usano la prenotazione degli artefatti, quindi gli agenti NavMesh servono al massimo come confronto.
