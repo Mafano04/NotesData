@@ -5,9 +5,9 @@ Le funzionalità principali del tutorial risultano operative, con alcuni aspetti
 - **Waypoint movement (1 agente) verso Token Machine:** 
 - **Waypoint movement (1 agente) verso InfoPoint e poi Cinema:** funzionante.
 - **Test con 2 agenti verso la Token Machine** funzionante, nessun problema di sovrapposizione riscontrato, mutua esclusione rispettata.
-- **Test con 2 agenti verso la InfoPoint e poi Cinema** funzionante, nessun problema di sovrapposizione riscontrato.
-- **Test con 2 agenti con piani diversi (i due visti prima)** funzionante, nessun problema di sovrapposizione riscontrato.
-- **Ripetizione con Agenti Animati** funzionante, animazioni coerenti con gli stati degli agenti
+- **Test con 2 agenti verso la InfoPoint e poi Cinema:** funzionante, nessun problema di sovrapposizione riscontrato.
+- **Test con 2 agenti con piani diversi (i due visti prima):** funzionante, nessun problema di sovrapposizione riscontrato.
+- **Ripetizione con Agenti Animati:** funzionante, animazioni coerenti con gli stati degli agenti
 - **Topological movement con JaCaMo:** non funzionante, genera un errore JaCaMo.
   > [esplo2] [vesna] go_to Target<no-value> blocked. at=[] env_manager=[] graphReady=[] current_room=[] ...
 
