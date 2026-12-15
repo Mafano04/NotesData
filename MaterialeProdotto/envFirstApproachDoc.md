@@ -9,18 +9,10 @@ Le funzionalità principali del tutorial risultano operative, con alcuni aspetti
 - **Test con 2 agenti con piani diversi (i due visti prima)** funzionante, nessun problema di sovrapposizione riscontrato.
 - **Ripetizione con Agenti Animati** funzionante, animazioni coerenti con gli stati degli agenti
 - **Topological movement con JaCaMo:** non funzionante, genera un errore JaCaMo.
+  > [esplo2] [vesna] go_to Target<no-value> blocked. at=[] env_manager=[] graphReady=[] current_room=[] ...
 
 ---
 
-## 2. Linee Guida Operative
-
-### Gestione Collisione con l'Utente
+## 2. Gestione Collisione con l'Utente
 - **Verifica del Collider:** controllare che l'oggetto che rappresenta l'utente nella scena disponga di un componente collider coerente con la sua forma e il tipo di movimento previsto.
 
-### Risoluzione Errore JaCaMo nel Topological Movement
-- **Analisi del log:** raccogliere e leggere il messaggio di errore completo prodotto da JaCaMo durante l'esecuzione del topological movement per individuare l'ambito esatto del problema (credenze, piani, percezioni o riferimenti alla mappa).
-
----
-
-## 3. Riepilogo per il Prossimo Ciclo di Verifica
-1. Aggiungere o verificare il collider sull'utente e ritestare il passaggio degli agenti attorno a esso.
